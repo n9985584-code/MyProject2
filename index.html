@@ -1,13 +1,107 @@
 <!doctype html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>MyProject</title>
+    <meta charset="UTF-8" />
+    <title>Расширенная страница</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            background-color: #4CAF50;
+            padding: 20px;
+            color: white;
+        }
+        h1 {
+            margin: 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+        }
+        section {
+            margin: 20px 0;
+        }
+        ul {
+            list-style-type: square;
+        }
+        form {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 400px;
+            margin: 0 auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        input[type="text"], input[type="email"] {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0 16px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 10px;
+            background-color: #ddd;
+        }
+    </style>
 </head>
 <body>
+<header>
+    <h1>Добро пожаловать на мою страницу!</h1>
+</header>
 
+<section>
+    <h2>Об этом сайте</h2>
+    <p>Это пример расширенной HTML-страницы с разными элементами: изображениями, списками и формой.</p>
+    <img src="https://via.placeholder.com/800x300" alt="Пример изображения" />
+</section>
+
+<section>
+    <h2>Мои интересы</h2>
+    <ul>
+        <li>Программирование</li>
+        <li>Путешествия</li>
+        <li>Чтение книг</li>
+        <li>Фотография</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Обратная связь</h2>
+    <form>
+        <label for="name">Имя:</label><br />
+        <input type="text" id="name" name="name" placeholder="Ваше имя" /><br />
+
+        <label for="email">Электронная почта:</label><br />
+        <input type="email" id="email" name="email" placeholder="example@domain.com" /><br />
+
+        <input type="submit" value="Отправить" />
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2024 Моя страница</p>
+</footer>
 </body>
 </html>
